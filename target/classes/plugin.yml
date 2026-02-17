@@ -1,0 +1,13 @@
+name: ArtixClans
+version: 1.0.0
+author: artix
+main: sakiuwu.artix.ArtixClans
+api-version: 1.13
+description: Sistema de clans completo
+softdepend: [TAB]
+
+commands:
+  clan:
+    description: Comando principal
+    aliases: [cl, cla]
+    usage: /clan help

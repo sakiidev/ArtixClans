@@ -1,0 +1,23 @@
+# Configuração do SakiClan
+# Author: saki
+
+database:
+  type: "json"
+  auto-save: 300
+
+messages:
+  prefix: "&8[&dSakiClan&8] &r"
+  no-permission: "&cVocê não tem permissão!"
+  player-only: "&cApenas jogadores!"
+  clan-created: "&aClan &f{name} &acriado! Tag: &7[{tag}]"
+  clan-deleted: "&cClan deletado!"
+  clan-not-exists: "&cClan não existe!"
+  already-in-clan: "&cVocê já está em um clan!"
+  not-in-clan: "&cVocê não está em um clan!"
+  invite-sent: "&aConvite enviado para &f{player}&a!"
+  player-not-found: "&cJogador não encontrado!"
+  not-leader: "&cApenas o líder!"
+  promoted: "&aPromovido para &f{cargo}&a!"
+  transferred: "&aLiderança transferida para &f{player}&a!"
+  kicked: "&cJogador expulso!"
+  cargo-created: "&aCargo &f{cargo} &acriado!"

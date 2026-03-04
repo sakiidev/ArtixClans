@@ -81,14 +81,14 @@ ArtixClans/
 - [ ] Sistema de evolução de clãs
 
 ## 🐛 Reportar Bugs
-Encontrou um bug? Por favor, abra uma [issue](https://github.com/sakiidev/ArtixClans/issues) com:
+Encontrou um bug? Por favor, abra uma [issue](https://github.com/eunyko/ArtixClans/issues) com:
 - Descrição detalhada do problema
 - Passos para reproduzir
 - Logs de erro (se houver)
 
 ## 📞 Suporte
 - **E-mail**: falar.saki@gmail.com
-- **GitHub**: [@sakiidev](https://github.com/sakiidev)
+- **GitHub**: [@nyko](https://github.com/eunyko)
 
 ## 📜 Licença
 Este projeto está licenciado sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para mais detalhes.

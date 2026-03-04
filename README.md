@@ -94,7 +94,7 @@ Encontrou um bug? Por favor, abra uma [issue](https://github.com/sakiidev/ArtixC
 Este projeto está licenciado sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ## 👨‍💻 Autor
-Desenvolvido por **sakiidev** com ❤️ para a comunidade Minecraft.
+Desenvolvido por **nyko** com ❤️ para a comunidade Minecraft.
 
 ---
 
